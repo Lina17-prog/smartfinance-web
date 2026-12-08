@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Reportes de SmartFinance. Estructura HTML basada en las interfaces suministradas.">
+  <title>Reportes | SmartFinance</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <meta name="theme-color" content="#0b3046">
+  <link rel="stylesheet" href="css/movil.css">
+  <script src="js/interfaz-movil.js" defer></script>
+  <link rel="stylesheet" href="css/acceso.css">
+  <script src="js/acceso.js" defer></script>
+</head>
+<body class="page-reportes visual-design">
+  <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+  <header class="site-header">
+    <button class="mobile-menu-button" type="button" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <p class="brand"><a href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Smart<span class="mint-text">Finance</span></span></a></p>
+    <div class="toolbar">
+      <form role="search" aria-label="Búsqueda general">
+        <label for="busqueda-general" class="sr-only">Buscar movimientos, categorías o cuentas</label>
+        <input type="search" id="busqueda-general" name="consulta" placeholder="⌕  Buscar movimientos, categorías, cuentas...">
+        <button type="submit" disabled class="sr-only">Buscar</button>
+      </form>
+      <a href="registrar-movimiento.html" class="button primary">+  Registrar movimiento</a>
+      <button type="button" disabled aria-label="Notificaciones" class="notification">♧</button>
+      <a href="completar-perfil.html" class="user-menu"><span class="image-crop avatar" role="img" aria-label="Avatar del perfil de ejemplo" style="aspect-ratio:47/48"><img src="assets/interfaces/04-panel-principal.png" alt="" style="width:3080.85106%;left:-2568.08511%;top:-25.00000%" width="1448" height="1086"></span><span data-profile-name>Lina Escobar</span><span aria-hidden="true">⌄</span></a>
+    </div>
+  </header>
+  <aside class="sidebar" id="navegacion-principal">
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="panel-principal.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>Panel principal</span></a></li>
+        <li><a href="registrar-movimiento.html"><span class="nav-icon" aria-hidden="true">⇄</span><span>Movimientos</span></a></li>
+        <li><a href="historial.html"><span class="nav-icon" aria-hidden="true">◷</span><span>Historial</span></a></li>
+        <li><a href="cuentas.html"><span class="nav-icon" aria-hidden="true">▣</span><span>Cuentas</span></a></li>
+        <li><button type="button" disabled aria-label="Categorías: pantalla no incluida en las referencias"><span class="nav-icon" aria-hidden="true">◇</span><span>Categorías</span></button></li>
+        <li><a href="presupuestos.html"><span class="nav-icon" aria-hidden="true">◎</span><span>Presupuestos</span></a></li>
+        <li><a href="reportes.html" aria-current="page"><span class="nav-icon" aria-hidden="true">▥</span><span>Reportes</span></a></li>
+        <li><button type="button" disabled aria-label="Notificaciones: pantalla no incluida en las referencias"><span class="nav-icon" aria-hidden="true">♧</span><span>Notificaciones</span></button></li>
+        <li><a href="completar-perfil.html"><span class="nav-icon" aria-hidden="true">♙</span><span>Perfil</span></a></li>
+      </ul>
+    </nav>
+  <div class="sidebar-decoration" aria-hidden="true">
+<i></i><i></i><i></i><i></i>
+</div></aside>
+  <main id="contenido" tabindex="-1">
+    <p id="aviso-accion" class="action-notice" role="alert" tabindex="-1" hidden></p>
+    <div class="page-heading">
+<div class="heading-copy">
+<h1>Reportes</h1>
+    <p>Analiza tus finanzas, identifica tendencias y toma mejores decisiones.</p>
+    </div>
+<div class="report-tools">
+<p class="period-select"><label for="periodo" class="sr-only">Período</label> <select id="periodo" name="periodo" disabled><option value="2024-08_2025-01">Últimos 6 meses</option></select></p>
+    <p class="report-actions"><button type="button" disabled>Exportar PDF</button> <button type="button" disabled>Descargar Excel</button></p>
+    </div>
+</div>
+<div class="dashboard-grid">
+<section aria-labelledby="titulo-resumen-reportes" class="card stats-section">
+      <h2 id="titulo-resumen-reportes">Resumen del período</h2>
+      <dl class="summary-cards">
+      <div class="stat-green">
+<span class="stat-icon" aria-hidden="true">▣</span><dt>Ingresos totales</dt>
+<dd><strong>$ 31.200.000 COP</strong></dd>
+<dd>+6,8 % vs. 6 meses anteriores</dd>
+</div>
+      <div class="stat-red">
+<span class="stat-icon" aria-hidden="true">↓</span><dt>Gastos totales</dt>
+<dd><strong>$ 20.880.000 COP</strong></dd>
+<dd>+3,1 % vs. 6 meses anteriores</dd>
+</div>
+      <div class="stat-gold">
+<span class="stat-icon" aria-hidden="true">↑</span><dt>Ahorro total</dt>
+<dd><strong>$ 10.320.000 COP</strong></dd>
+<dd>+14,9 % vs. 6 meses anteriores</dd>
+</div>
+      <div class="stat-gold">
+<span class="stat-icon" aria-hidden="true">◎</span><dt>Tasa de ahorro</dt>
+<dd><strong>33,1 %</strong></dd>
+<dd>+2,3 puntos porcentuales vs. 6 meses anteriores</dd>
+</div>
+    </dl>
+    </section>
+    <section aria-labelledby="titulo-ingresos-gastos" class="card">
+      <h2 id="titulo-ingresos-gastos">Ingresos vs. gastos</h2>
+      <figure><span class="image-crop " role="img" aria-label="Gráfico financiero original de la interfaz de reportes" style="aspect-ratio:515/200"><img src="assets/interfaces/09-reportes.png" alt="" style="width:281.16505%;left:-60.97087%;top:-188.00000%" width="1448" height="1086"></span></figure></section>
+    <section aria-labelledby="titulo-tendencias" class="card">
+      <h2 id="titulo-tendencias">Tendencias mensuales</h2>
+      <figure><span class="image-crop " role="img" aria-label="Gráfico financiero original de la interfaz de reportes" style="aspect-ratio:555/210"><img src="assets/interfaces/09-reportes.png" alt="" style="width:260.90090%;left:-157.65766%;top:-179.04762%" width="1448" height="1086"></span></figure></section>
+    <section aria-labelledby="titulo-distribucion" class="card category-distribution">
+      <h2 id="titulo-distribucion">Distribución por categoría</h2>
+      <div class="distribution-layout">
+<span class="image-crop donut" role="img" aria-label="Gráfico circular original de distribución por categoría" style="aspect-ratio:258/232"><img src="assets/interfaces/09-reportes.png" alt="" style="width:561.24031%;left:-119.37984%;top:-275.00000%" width="1448" height="1086"></span><p>Gastos totales: <strong>$ 20.880.000 COP</strong></p>
+      <div class="table-container">
+      <table>
+        <caption>Distribución de gastos del ejemplo</caption>
+        <thead><tr>
+<th scope="col">Categoría</th>
+<th scope="col">Porcentaje</th>
+</tr></thead>
+        <tbody>
+        <tr>
+<td>Alimentación</td>
+<td>32 %</td>
+</tr>
+        <tr>
+<td>Vivienda</td>
+<td>24 %</td>
+</tr>
+        <tr>
+<td>Transporte</td>
+<td>14 %</td>
+</tr>
+        <tr>
+<td>Servicios</td>
+<td>12 %</td>
+</tr>
+        <tr>
+<td>Salud</td>
+<td>8 %</td>
+</tr>
+        <tr>
+<td>Otros</td>
+<td>10 %</td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+    </div></section>
+    <section aria-labelledby="titulo-top-categorias" class="card">
+      <h2 id="titulo-top-categorias">Top 5 categorías de gasto</h2>
+      <div class="table-container">
+      <table>
+        <caption>Cinco categorías con mayor gasto en el ejemplo</caption>
+        <thead><tr>
+<th scope="col">Categoría</th>
+<th scope="col">Monto</th>
+<th scope="col">Porcentaje</th>
+</tr></thead>
+        <tbody>
+        <tr>
+<td>Alimentación<meter min="0" max="100" value="32" aria-label="Alimentación: 32 por ciento">32%</meter>
+</td>
+<td>$ 6.681.600 COP</td>
+<td>32 %</td>
+</tr>
+        <tr>
+<td>Vivienda<meter min="0" max="100" value="24" aria-label="Vivienda: 24 por ciento">24%</meter>
+</td>
+<td>$ 5.011.200 COP</td>
+<td>24 %</td>
+</tr>
+        <tr>
+<td>Transporte<meter min="0" max="100" value="14" aria-label="Transporte: 14 por ciento">14%</meter>
+</td>
+<td>$ 2.923.200 COP</td>
+<td>14 %</td>
+</tr>
+        <tr>
+<td>Servicios<meter min="0" max="100" value="12" aria-label="Servicios: 12 por ciento">12%</meter>
+</td>
+<td>$ 2.505.600 COP</td>
+<td>12 %</td>
+</tr>
+        <tr>
+<td>Salud<meter min="0" max="100" value="8" aria-label="Salud: 8 por ciento">8%</meter>
+</td>
+<td>$ 1.670.400 COP</td>
+<td>8 %</td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+    </section>
+    <section aria-labelledby="titulo-recomendaciones" class="card recommendations">
+      <h2 id="titulo-recomendaciones">Insights y recomendaciones</h2>
+      <article><h3>Tu ahorro aumentó</h3>
+<p>Ahorraste un 14,9 % más que en el período anterior. ¡Buen trabajo!</p></article>
+      <article><h3>Gasto en alimentación alto</h3>
+<p>Representa el 32 % de tus gastos. Considera planificar compras o buscar alternativas.</p></article>
+      <article><h3>Oportunidad de mejora</h3>
+<p>Tus gastos crecieron 3,1 %. Revisa las categorías con mayor aumento y ajusta tu presupuesto.</p></article>
+      </section>
+  </div></main>
+  <footer class="site-footer">
+    <p>SmartFinance · Demostración · Datos de ejemplo.<span class="owner-credit">Proyecto de Lina Marcela Escobar González · <a href="https://github.com/Lina17-prog">@Lina17-prog</a></span></p>
+    <nav aria-label="Recorrido de las interfaces">
+      <a href="index.html">Inicio</a> ·
+      <a href="mapa-navegacion.html">Mapa de navegación y acceso a las pantallas</a>
+    </nav>
+  </footer>
+  <details class="reference">
+    <summary>Ver la interfaz de referencia: Reportes</summary>
+    <figure>
+      <a href="assets/interfaces/09-reportes.png">
+        <img src="assets/interfaces/09-reportes.png" alt="Diseño de referencia de Reportes en SmartFinance" loading="lazy">
+      </a>
+      <figcaption>Imagen suministrada para esta pantalla. Abre la imagen para verla en su tamaño original.</figcaption>
+    </figure>
+  </details>
+
+  <nav class="mobile-bottom-nav" aria-label="Accesos rápidos">
+    <a href="panel-principal.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>Panel</span></a>
+    <a href="historial.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Movimientos</span></a>
+    <a href="registrar-movimiento.html" class="mobile-new"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Registrar</span></a>
+    <a href="cuentas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 10h18M16 15h2"/></svg><span>Cuentas</span></a>
+    <a href="#navegacion-principal" data-open-menu><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menú</span></a>
+  </nav>
+</body>
+</html>

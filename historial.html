@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Historial de movimientos de SmartFinance. Estructura HTML basada en las interfaces suministradas.">
+  <title>Historial de movimientos | SmartFinance</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <meta name="theme-color" content="#0b3046">
+  <link rel="stylesheet" href="css/movil.css">
+  <script src="js/interfaz-movil.js" defer></script>
+  <link rel="stylesheet" href="css/acceso.css">
+  <script src="js/acceso.js" defer></script>
+</head>
+<body class="page-historial visual-design">
+  <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+  <header class="site-header">
+    <button class="mobile-menu-button" type="button" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <p class="brand"><a href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Smart<span class="mint-text">Finance</span></span></a></p>
+    <div class="toolbar">
+      <form role="search" aria-label="Búsqueda general">
+        <label for="busqueda-general" class="sr-only">Buscar movimientos, categorías o cuentas</label>
+        <input type="search" id="busqueda-general" name="consulta" placeholder="⌕  Buscar movimientos, categorías, cuentas...">
+        <button type="submit" disabled class="sr-only">Buscar</button>
+      </form>
+      <a href="registrar-movimiento.html" class="button primary">+  Registrar movimiento</a>
+      <button type="button" disabled aria-label="Notificaciones" class="notification">♧</button>
+      <a href="completar-perfil.html" class="user-menu"><span class="image-crop avatar" role="img" aria-label="Avatar del perfil de ejemplo" style="aspect-ratio:47/48"><img src="assets/interfaces/04-panel-principal.png" alt="" style="width:3080.85106%;left:-2568.08511%;top:-25.00000%" width="1448" height="1086"></span><span data-profile-name>Lina Escobar</span><span aria-hidden="true">⌄</span></a>
+    </div>
+  </header>
+  <aside class="sidebar" id="navegacion-principal">
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="panel-principal.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>Panel principal</span></a></li>
+        <li><a href="registrar-movimiento.html"><span class="nav-icon" aria-hidden="true">⇄</span><span>Movimientos</span></a></li>
+        <li><a href="historial.html" aria-current="page"><span class="nav-icon" aria-hidden="true">◷</span><span>Historial</span></a></li>
+        <li><a href="cuentas.html"><span class="nav-icon" aria-hidden="true">▣</span><span>Cuentas</span></a></li>
+        <li><button type="button" disabled aria-label="Categorías: pantalla no incluida en las referencias"><span class="nav-icon" aria-hidden="true">◇</span><span>Categorías</span></button></li>
+        <li><a href="presupuestos.html"><span class="nav-icon" aria-hidden="true">◎</span><span>Presupuestos</span></a></li>
+        <li><a href="reportes.html"><span class="nav-icon" aria-hidden="true">▥</span><span>Reportes</span></a></li>
+        <li><button type="button" disabled aria-label="Notificaciones: pantalla no incluida en las referencias"><span class="nav-icon" aria-hidden="true">♧</span><span>Notificaciones</span></button></li>
+        <li><a href="completar-perfil.html"><span class="nav-icon" aria-hidden="true">♙</span><span>Perfil</span></a></li>
+      </ul>
+    </nav>
+  <div class="sidebar-decoration" aria-hidden="true">
+<i></i><i></i><i></i><i></i>
+</div></aside>
+  <main id="contenido" tabindex="-1">
+    <p id="aviso-accion" class="action-notice" role="alert" tabindex="-1" hidden></p>
+    <div class="page-heading">
+<div class="heading-copy">
+<h1>Historial de movimientos</h1>
+    <p>Consulta, filtra y gestiona todos tus movimientos financieros.</p>
+    </div>
+<p class="period-select"><label for="periodo" class="sr-only">Período</label> <select id="periodo" name="periodo" disabled><option value="2025-01">Enero 2025</option></select></p>
+    </div>
+<section aria-labelledby="titulo-totales-historial" class="stats-section">
+      <h2 id="titulo-totales-historial">Totales del período</h2>
+      <dl class="summary-cards">
+      <div class="stat-green">
+<span class="stat-icon" aria-hidden="true">▣</span><dt>Total de ingresos</dt>
+<dd><strong>$ 5.200.000 COP</strong></dd>
+<dd>+4,0 % vs. diciembre de 2024</dd>
+</div>
+      <div class="stat-red">
+<span class="stat-icon" aria-hidden="true">↓</span><dt>Total de gastos</dt>
+<dd><strong>$ 3.480.000 COP</strong></dd>
+<dd>+2,9 % vs. diciembre de 2024</dd>
+</div>
+    </dl>
+    </section>
+    <section aria-labelledby="titulo-filtros" class="history-filters">
+      <h2 id="titulo-filtros">Buscar y filtrar movimientos</h2>
+      <form id="filtros-historial">
+        <p class="history-search"><label for="buscar-movimiento">Buscar movimiento</label><br><input type="search" id="buscar-movimiento" name="consulta" placeholder="Descripción, categoría o monto"></p>
+        <fieldset>
+<legend>Fecha</legend>
+<label for="desde">Desde</label> <input type="date" id="desde" name="desde" value="2025-01-01"><label for="hasta">Hasta</label> <input type="date" id="hasta" name="hasta" value="2025-01-31">
+</fieldset>
+        <p><label for="filtro-tipo">Tipo</label> <select id="filtro-tipo" name="tipo"><option value="">Todos</option>
+<option>Ingreso</option>
+<option>Gasto</option>
+<option>Pago</option>
+<option>Transferencia</option></select></p>
+        <p><label for="filtro-categoria">Categoría</label> <select id="filtro-categoria" name="categoria"><option value="">Todas</option>
+<option>Ingresos</option>
+<option>Alimentación</option>
+<option>Transporte</option>
+<option>Servicios</option>
+<option>Ocio / Viajes</option>
+<option>Entretenimiento</option>
+<option>Salud</option>
+<option>Vivienda</option></select></p>
+        <p><label for="filtro-cuenta">Cuenta</label> <select id="filtro-cuenta" name="cuenta"><option value="">Todas</option>
+<option>Cuenta Principal</option>
+<option>Cuenta Nómina</option>
+<option>Tarjeta de Crédito</option></select></p>
+        <p><label for="filtro-estado">Estado</label> <select id="filtro-estado" name="estado"><option value="">Todos</option>
+<option>Completado</option>
+<option>Pendiente</option></select></p>
+        <button type="submit" disabled>Aplicar filtros</button> <button type="button" disabled>Exportar</button>
+      </form>
+    </section>
+    <section aria-labelledby="titulo-resultados" class="card history-results">
+      <h2 id="titulo-resultados">Resultados (12 movimientos en la referencia)</h2>
+      <p><button type="button" disabled>Editar selección</button> <button type="button" disabled>Ver detalle de la selección</button></p>
+      <div class="table-container">
+      <table class="mobile-records" role="table">
+        <caption>Ocho movimientos visibles en la interfaz original</caption>
+        <thead role="rowgroup"><tr role="row">
+<th scope="col" role="columnheader">Seleccionar</th>
+<th scope="col" role="columnheader">Fecha</th>
+<th scope="col" role="columnheader">Descripción</th>
+<th scope="col" role="columnheader">Categoría</th>
+<th scope="col" role="columnheader">Cuenta</th>
+<th scope="col" role="columnheader">Tipo</th>
+<th scope="col" role="columnheader">Monto</th>
+<th scope="col" role="columnheader">Estado</th>
+<th scope="col" role="columnheader">Acciones</th>
+</tr></thead>
+        <tbody role="rowgroup">
+        <tr role="row">
+<td role="cell" data-label="Seleccionar"><input type="checkbox" name="movimiento" value="1" aria-label="Seleccionar Supermercado Éxito"></td>
+<td role="cell" data-label="Fecha"><time datetime="2025-01-28">28 ene 2025</time></td>
+<td role="cell" data-label="Descripción">Supermercado Éxito</td>
+<td role="cell" data-label="Categoría" class="category-pill">Alimentación</td>
+<td role="cell" data-label="Cuenta">Cuenta Principal</td>
+<td role="cell" data-label="Tipo">Gasto</td>
+<td role="cell" data-label="Monto" class="amount-expense">- $ 356.000 COP</td>
+<td role="cell" data-label="Estado" class="status-completed">● Completado</td>
+<td role="cell" data-label="Acciones">
+<button type="button" disabled aria-label="Ver detalle de Supermercado Éxito">Ver detalle</button> <button type="button" disabled aria-label="Editar Supermercado Éxito">Editar</button>
+</td>
+</tr>
+        <tr role="row">
+<td role="cell" data-label="Seleccionar"><input type="checkbox" name="movimiento" value="2" aria-label="Seleccionar Transporte (SITP)"></td>
+<td role="cell" data-label="Fecha"><time datetime="2025-01-27">27 ene 2025</time></td>
+<td role="cell" data-label="Descripción">Transporte (SITP)</td>
+<td role="cell" data-label="Categoría" class="category-pill">Transporte</td>
+<td role="cell" data-label="Cuenta">Cuenta Principal</td>
+<td role="cell" data-label="Tipo">Gasto</td>
+<td role="cell" data-label="Monto" class="amount-expense">- $ 120.000 COP</td>
+<td role="cell" data-label="Estado" class="status-completed">● Completado</td>
+<td role="cell" data-label="Acciones">
+<button type="button" disabled aria-label="Ver detalle de Transporte (SITP)">Ver detalle</button> <button type="button" disabled aria-label="Editar Transporte (SITP)">Editar</button>
+</td>
+</tr>
+        <tr role="row">
+<td role="cell" data-label="Seleccionar"><input type="checkbox" name="movimiento" value="3" aria-label="Seleccionar Nómina"></td>
+<td role="cell" data-label="Fecha"><time datetime="2025-01-25">25 ene 2025</time></td>
+<td role="cell" data-label="Descripción">Nómina</td>
+<td role="cell" data-label="Categoría" class="category-pill">Ingresos</td>
+<td role="cell" data-label="Cuenta">Cuenta Nómina</td>
+<td role="cell" data-label="Tipo">Ingreso</td>
+<td role="cell" data-label="Monto" class="amount-income">+ $ 5.200.000 COP</td>
+<td role="cell" data-label="Estado" class="status-completed">● Completado</td>
+<td role="cell" data-label="Acciones">
+<button type="button" disabled aria-label="Ver detalle de Nómina">Ver detalle</button> <button type="button" disabled aria-label="Editar Nómina">Editar</button>
+</td>
+</tr>
+        <tr role="row">
+<td role="cell" data-label="Seleccionar"><input type="checkbox" name="movimiento" value="4" aria-label="Seleccionar Servicios (luz, agua, internet)"></td>
+<td role="cell" data-label="Fecha"><time datetime="2025-01-24">24 ene 2025</time></td>
+<td role="cell" data-label="Descripción">Servicios (luz, agua, internet)</td>
+<td role="cell" data-label="Categoría" class="category-pill">Servicios</td>
+<td role="cell" data-label="Cuenta">Cuenta Principal</td>
+<td role="cell" data-label="Tipo">Gasto</td>
+<td role="cell" data-label="Monto" class="amount-expense">- $ 298.000 COP</td>
+<td role="cell" data-label="Estado" class="status-completed">● Completado</td>
+<td role="cell" data-label="Acciones">
+<button type="button" disabled aria-label="Ver detalle de Servicios (luz, agua, internet)">Ver detalle</button> <button type="button" disabled aria-label="Editar Servicios (luz, agua, internet)">Editar</button>
+</td>
+</tr>
+        <tr role="row">
+<td role="cell" data-label="Seleccionar"><input type="checkbox" name="movimiento" value="5" aria-label="Seleccionar Viaje de vacaciones"></td>
+<td role="cell" data-label="Fecha"><time datetime="2025-01-20">20 ene 2025</time></td>
+<td role="cell" data-label="Descripción">Viaje de vacaciones</td>
+<td role="cell" data-label="Categoría" class="category-pill">Ocio / Viajes</td>
+<td role="cell" data-label="Cuenta">Tarjeta de Crédito</td>
+<td role="cell" data-label="Tipo">Gasto</td>
+<td role="cell" data-label="Monto" class="amount-expense">- $ 1.720.000 COP</td>
+<td role="cell" data-label="Estado" class="status-pending">● Pendiente</td>
+<td role="cell" data-label="Acciones">
+<button type="button" disabled aria-label="Ver detalle de Viaje de vacaciones">Ver detalle</button> <button type="button" disabled aria-label="Editar Viaje de vacaciones">Editar</button>
+</td>
+</tr>
+        <tr role="row">
+<td role="cell" data-label="Seleccionar"><input type="checkbox" name="movimiento" value="6" aria-label="Seleccionar Suscripción streaming"></td>
+<td role="cell" data-label="Fecha"><time datetime="2025-01-18">18 ene 2025</time></td>
+<td role="cell" data-label="Descripción">Suscripción streaming</td>
+<td role="cell" data-label="Categoría" class="category-pill">Entretenimiento</td>
+<td role="cell" data-label="Cuenta">Tarjeta de Crédito</td>
+<td role="cell" data-label="Tipo">Gasto</td>
+<td role="cell" data-label="Monto" class="amount-expense">- $ 29.900 COP</td>
+<td role="cell" data-label="Estado" class="status-completed">● Completado</td>
+<td role="cell" data-label="Acciones">
+<button type="button" disabled aria-label="Ver detalle de Suscripción streaming">Ver detalle</button> <button type="button" disabled aria-label="Editar Suscripción streaming">Editar</button>
+</td>
+</tr>
+        <tr role="row">
+<td role="cell" data-label="Seleccionar"><input type="checkbox" name="movimiento" value="7" aria-label="Seleccionar Consulta médica"></td>
+<td role="cell" data-label="Fecha"><time datetime="2025-01-15">15 ene 2025</time></td>
+<td role="cell" data-label="Descripción">Consulta médica</td>
+<td role="cell" data-label="Categoría" class="category-pill">Salud</td>
+<td role="cell" data-label="Cuenta">Cuenta Principal</td>
+<td role="cell" data-label="Tipo">Gasto</td>
+<td role="cell" data-label="Monto" class="amount-expense">- $ 180.000 COP</td>
+<td role="cell" data-label="Estado" class="status-completed">● Completado</td>
+<td role="cell" data-label="Acciones">
+<button type="button" disabled aria-label="Ver detalle de Consulta médica">Ver detalle</button> <button type="button" disabled aria-label="Editar Consulta médica">Editar</button>
+</td>
+</tr>
+        <tr role="row">
+<td role="cell" data-label="Seleccionar"><input type="checkbox" name="movimiento" value="8" aria-label="Seleccionar Arriendo"></td>
+<td role="cell" data-label="Fecha"><time datetime="2025-01-10">10 ene 2025</time></td>
+<td role="cell" data-label="Descripción">Arriendo</td>
+<td role="cell" data-label="Categoría" class="category-pill">Vivienda</td>
+<td role="cell" data-label="Cuenta">Cuenta Principal</td>
+<td role="cell" data-label="Tipo">Gasto</td>
+<td role="cell" data-label="Monto" class="amount-expense">- $ 1.500.000 COP</td>
+<td role="cell" data-label="Estado" class="status-completed">● Completado</td>
+<td role="cell" data-label="Acciones">
+<button type="button" disabled aria-label="Ver detalle de Arriendo">Ver detalle</button> <button type="button" disabled aria-label="Editar Arriendo">Editar</button>
+</td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+      <p>Mostrando 1 a 8 de 12 movimientos del ejemplo de referencia.</p>
+      <nav aria-label="Paginación del historial"><button type="button" disabled>Anterior</button> <button type="button" disabled>1</button> <button type="button" disabled>2</button> <button type="button" disabled>Siguiente</button></nav>
+      </section>
+  </main>
+  <footer class="site-footer">
+    <p>SmartFinance · Demostración · Datos de ejemplo.<span class="owner-credit">Proyecto de Lina Marcela Escobar González · <a href="https://github.com/Lina17-prog">@Lina17-prog</a></span></p>
+    <nav aria-label="Recorrido de las interfaces">
+      <a href="index.html">Inicio</a> ·
+      <a href="mapa-navegacion.html">Mapa de navegación y acceso a las pantallas</a>
+    </nav>
+  </footer>
+  <details class="reference">
+    <summary>Ver la interfaz de referencia: Historial de movimientos</summary>
+    <figure>
+      <a href="assets/interfaces/06-historial.png">
+        <img src="assets/interfaces/06-historial.png" alt="Diseño de referencia de Historial de movimientos en SmartFinance" loading="lazy">
+      </a>
+      <figcaption>Imagen suministrada para esta pantalla. Abre la imagen para verla en su tamaño original.</figcaption>
+    </figure>
+  </details>
+
+  <nav class="mobile-bottom-nav" aria-label="Accesos rápidos">
+    <a href="panel-principal.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>Panel</span></a>
+    <a href="historial.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Movimientos</span></a>
+    <a href="registrar-movimiento.html" class="mobile-new"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Registrar</span></a>
+    <a href="cuentas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 10h18M16 15h2"/></svg><span>Cuentas</span></a>
+    <a href="#navegacion-principal" data-open-menu><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menú</span></a>
+  </nav>
+</body>
+</html>

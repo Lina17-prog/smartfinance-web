@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Cuentas de SmartFinance. Estructura HTML basada en las interfaces suministradas.">
+  <title>Cuentas | SmartFinance</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <meta name="theme-color" content="#0b3046">
+  <link rel="stylesheet" href="css/movil.css">
+  <script src="js/interfaz-movil.js" defer></script>
+  <link rel="stylesheet" href="css/acceso.css">
+  <script src="js/acceso.js" defer></script>
+</head>
+<body class="page-cuentas visual-design">
+  <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+  <header class="site-header">
+    <button class="mobile-menu-button" type="button" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <p class="brand"><a href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Smart<span class="mint-text">Finance</span></span></a></p>
+    <div class="toolbar">
+      <form role="search" aria-label="Búsqueda general">
+        <label for="busqueda-general" class="sr-only">Buscar movimientos, categorías o cuentas</label>
+        <input type="search" id="busqueda-general" name="consulta" placeholder="⌕  Buscar movimientos, categorías, cuentas...">
+        <button type="submit" disabled class="sr-only">Buscar</button>
+      </form>
+      <a href="registrar-movimiento.html" class="button primary">+  Registrar movimiento</a>
+      <button type="button" disabled aria-label="Notificaciones" class="notification">♧</button>
+      <a href="completar-perfil.html" class="user-menu"><span class="image-crop avatar" role="img" aria-label="Avatar del perfil de ejemplo" style="aspect-ratio:47/48"><img src="assets/interfaces/04-panel-principal.png" alt="" style="width:3080.85106%;left:-2568.08511%;top:-25.00000%" width="1448" height="1086"></span><span data-profile-name>Lina Escobar</span><span aria-hidden="true">⌄</span></a>
+    </div>
+  </header>
+  <aside class="sidebar" id="navegacion-principal">
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="panel-principal.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>Panel principal</span></a></li>
+        <li><a href="registrar-movimiento.html"><span class="nav-icon" aria-hidden="true">⇄</span><span>Movimientos</span></a></li>
+        <li><a href="historial.html"><span class="nav-icon" aria-hidden="true">◷</span><span>Historial</span></a></li>
+        <li><a href="cuentas.html" aria-current="page"><span class="nav-icon" aria-hidden="true">▣</span><span>Cuentas</span></a></li>
+        <li><button type="button" disabled aria-label="Categorías: pantalla no incluida en las referencias"><span class="nav-icon" aria-hidden="true">◇</span><span>Categorías</span></button></li>
+        <li><a href="presupuestos.html"><span class="nav-icon" aria-hidden="true">◎</span><span>Presupuestos</span></a></li>
+        <li><a href="reportes.html"><span class="nav-icon" aria-hidden="true">▥</span><span>Reportes</span></a></li>
+        <li><button type="button" disabled aria-label="Notificaciones: pantalla no incluida en las referencias"><span class="nav-icon" aria-hidden="true">♧</span><span>Notificaciones</span></button></li>
+        <li><a href="completar-perfil.html"><span class="nav-icon" aria-hidden="true">♙</span><span>Perfil</span></a></li>
+      </ul>
+    </nav>
+  <div class="sidebar-decoration" aria-hidden="true">
+<i></i><i></i><i></i><i></i>
+</div></aside>
+  <main id="contenido" tabindex="-1">
+    <p id="aviso-accion" class="action-notice" role="alert" tabindex="-1" hidden></p>
+    <div class="page-heading">
+<div class="heading-copy">
+<h1>Cuentas</h1>
+    <p>Gestiona tus cuentas financieras, consulta sus saldos y movimientos.</p>
+    </div>
+<p class="period-select"><label for="periodo" class="sr-only">Período</label> <select id="periodo" name="periodo" disabled><option value="2025-01">Enero 2025</option></select></p>
+    </div>
+<section aria-labelledby="titulo-saldo-cuentas" class="accounts-overview">
+      <h2 id="titulo-saldo-cuentas">Resumen de cuentas</h2>
+      <dl class="summary-cards">
+      <div class="stat-mint">
+<span class="stat-icon" aria-hidden="true">▣</span><dt>Saldo total en cuentas</dt>
+<dd><strong>$ 8.450.000 COP</strong></dd>
+<dd>+5,8 % vs. mes anterior</dd>
+</div>
+    </dl>
+      <button type="button" disabled>Agregar cuenta</button>
+    </section>
+    <div role="group" aria-label="Filtrar cuentas por estado">
+<button type="button" disabled>Todas (4)</button> <button type="button" disabled>Activas (4)</button> <button type="button" disabled>Inactivas (0)</button>
+</div>
+    <p><label for="orden-cuentas">Ordenar por</label> <select id="orden-cuentas" name="orden" disabled><option>Tipo de cuenta</option></select></p>
+    <section aria-labelledby="titulo-lista-cuentas" class="account-list">
+      <h2 id="titulo-lista-cuentas">Tus cuentas</h2>
+      <article class="account-card card" aria-labelledby="cuenta-1">
+      <h3 id="cuenta-1">Ahorros</h3>
+      <p>Banco Nacional</p>
+      <dl>
+<dt>Número de cuenta</dt>
+<dd>**** 4587</dd>
+<dt>Estado</dt>
+<dd>Activa</dd>
+<dt>Saldo</dt>
+<dd>$ 3.200.000 COP</dd>
+</dl>
+
+      <p class="account-actions"><button type="button" disabled aria-label="Ver movimientos de Ahorros">Ver movimientos</button> <button type="button" disabled aria-label="Editar cuenta Ahorros">Editar</button> <button type="button" disabled aria-label="Más opciones de Ahorros">Más opciones</button></p>
+    </article><article class="account-card card" aria-labelledby="cuenta-2">
+      <h3 id="cuenta-2">Corriente</h3>
+      <p>Banco de Bogotá</p>
+      <dl>
+<dt>Número de cuenta</dt>
+<dd>**** 8934</dd>
+<dt>Estado</dt>
+<dd>Activa</dd>
+<dt>Saldo</dt>
+<dd>$ 2.750.000 COP</dd>
+</dl>
+
+      <p class="account-actions"><button type="button" disabled aria-label="Ver movimientos de Corriente">Ver movimientos</button> <button type="button" disabled aria-label="Editar cuenta Corriente">Editar</button> <button type="button" disabled aria-label="Más opciones de Corriente">Más opciones</button></p>
+    </article><article class="account-card card" aria-labelledby="cuenta-3">
+      <h3 id="cuenta-3">Efectivo</h3>
+      <p>Billetera personal</p>
+      <dl>
+<dt>Número de cuenta</dt>
+<dd>**** 0000</dd>
+<dt>Estado</dt>
+<dd>Activa</dd>
+<dt>Saldo</dt>
+<dd>$ 500.000 COP</dd>
+</dl>
+
+      <p class="account-actions"><button type="button" disabled aria-label="Ver movimientos de Efectivo">Ver movimientos</button> <button type="button" disabled aria-label="Editar cuenta Efectivo">Editar</button> <button type="button" disabled aria-label="Más opciones de Efectivo">Más opciones</button></p>
+    </article><article class="account-card card" aria-labelledby="cuenta-4">
+      <h3 id="cuenta-4">Tarjeta de crédito</h3>
+      <p>Banco Nacional</p>
+      <dl>
+<dt>Número de cuenta</dt>
+<dd>**** 2219</dd>
+<dt>Estado</dt>
+<dd>Activa</dd>
+<dt>Saldo utilizado</dt>
+<dd>$ 2.000.000 COP</dd>
+<dt>Límite de crédito</dt>
+<dd>$ 5.000.000 COP</dd>
+</dl>
+      <p class="credit-usage"><meter min="0" max="100" value="40" aria-label="Cupo de crédito utilizado: 40 por ciento">40 %</meter> 40 % utilizado</p>
+      <p class="account-actions"><button type="button" disabled aria-label="Ver movimientos de Tarjeta de crédito">Ver movimientos</button> <button type="button" disabled aria-label="Editar cuenta Tarjeta de crédito">Editar</button> <button type="button" disabled aria-label="Más opciones de Tarjeta de crédito">Más opciones</button></p>
+    </article>
+    </section>
+    </main>
+  <footer class="site-footer">
+    <p>SmartFinance · Demostración · Datos de ejemplo.<span class="owner-credit">Proyecto de Lina Marcela Escobar González · <a href="https://github.com/Lina17-prog">@Lina17-prog</a></span></p>
+    <nav aria-label="Recorrido de las interfaces">
+      <a href="index.html">Inicio</a> ·
+      <a href="mapa-navegacion.html">Mapa de navegación y acceso a las pantallas</a>
+    </nav>
+  </footer>
+  <details class="reference">
+    <summary>Ver la interfaz de referencia: Cuentas</summary>
+    <figure>
+      <a href="assets/interfaces/07-cuentas.png">
+        <img src="assets/interfaces/07-cuentas.png" alt="Diseño de referencia de Cuentas en SmartFinance" loading="lazy">
+      </a>
+      <figcaption>Imagen suministrada para esta pantalla. Abre la imagen para verla en su tamaño original.</figcaption>
+    </figure>
+  </details>
+
+  <nav class="mobile-bottom-nav" aria-label="Accesos rápidos">
+    <a href="panel-principal.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>Panel</span></a>
+    <a href="historial.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Movimientos</span></a>
+    <a href="registrar-movimiento.html" class="mobile-new"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Registrar</span></a>
+    <a href="cuentas.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 10h18M16 15h2"/></svg><span>Cuentas</span></a>
+    <a href="#navegacion-principal" data-open-menu><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menú</span></a>
+  </nav>
+</body>
+</html>

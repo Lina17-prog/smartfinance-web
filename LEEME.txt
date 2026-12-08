@@ -1,0 +1,21 @@
+SMARTFINANCE - VERSIÓN WEB DE LINA17-PROG
+
+Autoría: Lina Marcela Escobar González (@Lina17-prog).
+Proyecto HTML, CSS y JavaScript para GitHub Pages y Visual Studio Code.
+Abre index.html para revisar la interfaz en el computador.
+
+Se corrigió el recorrido desde el inicio mediante Explorar demostración.
+Iniciar sesión explica los campos vacíos, el correo inválido, la ausencia de
+conexión y los métodos de ingreso que aún no están configurados.
+El acceso de demostración permite recorrer todas las pantallas.
+Las acciones pendientes ahora muestran una explicación; no guardan registros.
+
+El ingreso real con Google o correo, las cuentas de usuario y el almacenamiento
+financiero aún requieren un servicio de autenticación y una base de datos.
+No se envían ni se guardan contraseñas. El nombre de demostración solo permanece
+en la sesión del navegador. Los importes y gráficos siguen siendo ejemplos.
+
+Para GitHub Pages: publica el contenido de esta carpeta en la raíz de un
+repositorio de tu cuenta y selecciona main y / (root) en Settings > Pages.
+El archivo .nojekyll conserva los archivos HTML y recursos sin procesarlos.
+No se necesitan npm install, Flutter ni un APK para esta versión web.

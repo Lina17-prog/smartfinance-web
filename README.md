@@ -6,6 +6,6 @@ https://lina17-prog.github.io/smartfinance-web/
 
 Gestión financiera local y cliente conectado a Supabase con protección por usuario.
 Ingreso con Google activado y comprobado con la cuenta del titular. Registro inicial
-guardado en Supabase. La publicación para acceso general de Google y la prueba en
+guardado en Supabase y persistencia comprobada entre dos sesiones independientes. La publicación para acceso general de Google y la prueba en
 dispositivos físicos Android/portátil siguen pendientes.
 Consultar LEEME.txt para las funciones, validaciones y limitaciones actuales.

@@ -1,0 +1,31 @@
+VALIDACIÓN DE CUENTAS Y SINCRONIZACIÓN — 8 de diciembre de 2026
+
+SERVICIO REAL
+- Google habilitado y acceso completo con la cuenta del titular.
+- Retorno mediante PKCE a la web de GitHub Pages; panel con cuenta conectada.
+- Registro inicial creado en Supabase.
+- Categoría Educación guardada desde una sesión y recuperada desde otra que
+  empezó sin iniciar sesión. La categoría permanece disponible en la cuenta.
+- Cierre de la segunda sesión correcto; los datos de la cuenta no aparecen
+  en el modo local. La primera sesión conserva su acceso.
+- Lectura y escritura sin sesión rechazadas por el servicio real.
+- RLS habilitado y políticas por auth.uid() para los registros del usuario.
+
+CLIENTE Y VISTA
+- Pruebas simuladas: PKCE, perfil, registro por usuario, revisión de cambios,
+  confirmación de correo, sesión expirada y fallo de red sin guardado local
+  silencioso. Error de proveedor de Google desactivado mostrado en español.
+- Carga con aviso de espera; sin mostrar los saldos de ejemplo del diseño.
+- Categorías a 390 píxeles; acceso, privacidad y condiciones a 320 píxeles:
+  sin desbordamiento horizontal.
+- Los archivos publicados coinciden con el código de entrega y del escritorio.
+
+LÍMITES DE ESTA VALIDACIÓN
+- No se usaron dos cuentas de Google de personas distintas para una prueba
+  de aislamiento cruzado; se comprobaron la configuración RLS y el rechazo
+  sin sesión.
+- No se utilizó un teléfono Android físico; las comprobaciones de tamaño
+  móvil se realizaron en el navegador.
+- Google mantiene pendiente la confirmación final del paso a producción.
+- El correo general requiere SMTP propio; no se probó el registro de correo
+  con destinatarios externos. Avisos automáticos fuera de la app pendientes.

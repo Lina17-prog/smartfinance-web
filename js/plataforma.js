@@ -38,6 +38,7 @@ if(page==='asesoria')html=title('Orientación financiera')+`<section class="card
 main.innerHTML=mode()+html;
 const m=document.getElementById('mes-activo');if(m)m.onchange=()=>{if(m.value){month=m.value;render();}};
 document.querySelectorAll('[data-profile-name]').forEach(el=>el.textContent=state.profile.name||'Mi perfil');
+document.querySelectorAll('.user-menu').forEach(el=>el.setAttribute('aria-label',state.profile.name?'Perfil de '+state.profile.name:'Mi perfil'));
 document.querySelectorAll('[data-profile-initials]').forEach(el=>el.textContent=(state.profile.name||'SF').trim().split(/\s+/).slice(0,2).map(x=>x[0]).join('').toUpperCase());
 }
 function movementForm(t){return `<form id="movimiento-real" class="card sf-form" data-edit="${t?.id||''}">${select('type','Tipo',['ingreso','gasto','pago','transferencia'],t?.type||'gasto')}${select('account','Cuenta de origen',state.accounts.filter(a=>a.active),t?.account,'required')}${select('destination','Destino (obligatorio para transferir; tarjeta para abonar deuda)',[{id:'',name:'Sin destino: pago de servicio u obligación'},...state.accounts.filter(a=>a.active)],t?.destination||'')}${select('category','Categoría',state.categories,t?.category,'required')}${field('date','Fecha','date',t?.date||today(),'required')}${field('description','Descripción','text',t?.description,'required maxlength="120"')}${field('amount','Monto (COP)','number',t?t.amount/100:'','min="0.01" step="0.01" required')}${field('notes','Observaciones','text',t?.notes,'maxlength="300"')}<button>Guardar movimiento</button></form>`;}

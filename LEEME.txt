@@ -1,21 +1,34 @@
-SMARTFINANCE - VERSIÓN WEB DE LINA17-PROG
+SMARTFINANCE - ESTADO DE LA VERSIÓN FUNCIONAL
 
-Autoría: Lina Marcela Escobar González (@Lina17-prog).
-Proyecto HTML, CSS y JavaScript para GitHub Pages y Visual Studio Code.
-Abre index.html para revisar la interfaz en el computador.
+Código HTML, CSS y JavaScript. Se conserva la identidad visual del proyecto.
 
-Se corrigió el recorrido desde el inicio mediante Explorar demostración.
-Iniciar sesión explica los campos vacíos, el correo inválido, la ausencia de
-conexión y los métodos de ingreso que aún no están configurados.
-El acceso de demostración permite recorrer todas las pantallas.
-Las acciones pendientes ahora muestran una explicación; no guardan registros.
+FUNCIONES IMPLEMENTADAS EN MODO LOCAL
+Cuentas de ahorro, corriente, efectivo, débito y crédito; movimientos de ingreso,
+gasto, pagos de obligaciones, abonos de tarjetas y transferencias entre cuentas;
+edición y eliminación con recalculo de saldos; presupuestos por mes y categoría;
+historial con filtros; reportes y gráficos calculados; descarga CSV e impresión
+para guardar PDF; perfil; categorías; metas de ahorro; obligaciones y avisos al
+abrir la aplicación; comparación manual de costos de mantenimiento.
 
-El ingreso real con Google o correo, las cuentas de usuario y el almacenamiento
-financiero aún requieren un servicio de autenticación y una base de datos.
-No se envían ni se guardan contraseñas. El nombre de demostración solo permanece
-en la sesión del navegador. Los importes y gráficos siguen siendo ejemplos.
+MODO LOCAL
+Pulsa Abrir panel local. Crea una cuenta antes de registrar movimientos.
+Los datos se guardan en localStorage solo en este navegador y no se comparten
+con otros usuarios ni se sincronizan con otros dispositivos. Borrar los datos
+del navegador elimina esta información. No hay cuentas reales en modo local.
 
-Para GitHub Pages: publica el contenido de esta carpeta en la raíz de un
-repositorio de tu cuenta y selecciona main y / (root) en Settings > Pages.
-El archivo .nojekyll conserva los archivos HTML y recursos sin procesarlos.
-No se necesitan npm install, Flutter ni un APK para esta versión web.
+PENDIENTES PARA COMPLETAR LA PLATAFORMA
+Conectar el proyecto Supabase del titular y aplicar schema.sql con RLS.
+Configurar URL y clave pública en js/configuracion.js. Nunca usar service_role.
+Verificar ingreso, registro y aislamiento de usuarios en el servicio real.
+Configurar Google OAuth y sus direcciones de retorno en el proveedor.
+Probar sincronización y conflictos entre Android y portátil.
+Configurar y probar notificaciones automáticas fuera de la aplicación.
+Definir fuentes verificables de productos bancarios para asesoría actualizada.
+La comparación de cuotas actual usa valores introducidos manualmente.
+
+ABRIR EN ESCRITORIO Y ANDROID
+En el portátil puedes abrir index.html o usar VER_EN_CELULAR.cmd si está incluido.
+Desde Android abre https://lina17-prog.github.io/smartfinance-web/
+Esta es una web adaptable; no se ha generado un APK nativo.
+La fecha de prueba es diciembre de 2026. Las pruebas del núcleo y del recorrido
+local pasaron; el servicio remoto sigue pendiente y no se declara verificado.

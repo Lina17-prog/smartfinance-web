@@ -1,7 +1,10 @@
 # SMARTFINANCE
 
-Proyecto de @Lina17-prog.
+Proyecto de @Lina17-prog. Web adaptable para Android y portátil.
 
-Funciones de gestión financiera implementadas en modo local. Consultar LEEME.txt para el estado detallado y los requisitos pendientes de autenticación y sincronización.
+https://lina17-prog.github.io/smartfinance-web/
 
-Web: https://lina17-prog.github.io/smartfinance-web/
+Gestión financiera local y cliente conectado a Supabase con protección por usuario.
+Google OAuth todavía requiere la configuración del cliente en Google Cloud y su
+activación en Supabase. El acceso real y la sincronización están pendientes de prueba.
+Consultar LEEME.txt para las funciones, validaciones y limitaciones actuales.

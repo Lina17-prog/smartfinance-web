@@ -1,34 +1,45 @@
-SMARTFINANCE - ESTADO DE LA VERSIÓN FUNCIONAL
+SMARTFINANCE - ESTADO DE LA PLATAFORMA
 
-Código HTML, CSS y JavaScript. Se conserva la identidad visual del proyecto.
+Proyecto HTML, CSS y JavaScript de Lina17-prog.
+Web: https://lina17-prog.github.io/smartfinance-web/
 
-FUNCIONES IMPLEMENTADAS EN MODO LOCAL
-Cuentas de ahorro, corriente, efectivo, débito y crédito; movimientos de ingreso,
-gasto, pagos de obligaciones, abonos de tarjetas y transferencias entre cuentas;
-edición y eliminación con recalculo de saldos; presupuestos por mes y categoría;
-historial con filtros; reportes y gráficos calculados; descarga CSV e impresión
-para guardar PDF; perfil; categorías; metas de ahorro; obligaciones y avisos al
-abrir la aplicación; comparación manual de costos de mantenimiento.
+FUNCIONES DISPONIBLES
+Cuentas; ingresos, gastos, pagos, abonos de tarjetas y transferencias;
+edición y eliminación con recálculo de saldos; presupuestos; historial con
+filtros; reportes, gráficos, CSV y PDF mediante impresión; perfil; categorías;
+metas; obligaciones con avisos dentro de la aplicación; comparación manual
+de cuotas de mantenimiento.
+
+CUENTAS Y BASE DE DATOS
+Conexión configurada al proyecto Supabase del titular. Tabla finance_documents
+creada con protección RLS y cuatro políticas para datos del propio usuario.
+Comprobado en el servicio real: las solicitudes sin sesión no pueden leer ni
+escribir registros. Cliente oficial Supabase con PKCE y renovación de sesión.
+Los cambios con sesión se guardan en la nube; si el servidor falla, se muestra
+el error. No se cambia silenciosamente al guardado local.
+
+PENDIENTE DE FINALIZACIÓN Y PRUEBA
+Google OAuth todavía está desactivado: falta verificar la identidad del titular
+en Google Cloud y configurar el cliente OAuth y su secreto en Supabase.
+El ingreso real con Google y la sincronización Android/portátil aún no están
+verificados. No se declara esta integración terminada.
+El registro con correo está habilitado en Supabase y requiere confirmación.
+Para envío a usuarios generales debe configurarse un servicio SMTP propio;
+el correo de prueba de Supabase tiene restricciones de destinatarios y límites.
+El envío automático de avisos fuera de la app no está configurado.
+La asesoría compara cuotas escritas por el usuario; no consulta tarifas bancarias.
 
 MODO LOCAL
-Pulsa Abrir panel local. Crea una cuenta antes de registrar movimientos.
-Los datos se guardan en localStorage solo en este navegador y no se comparten
-con otros usuarios ni se sincronizan con otros dispositivos. Borrar los datos
-del navegador elimina esta información. No hay cuentas reales en modo local.
+Se guarda solo en este navegador. No se sincroniza con una cuenta.
+Los datos locales existentes se conservan separados de las cuentas en la nube.
+Cambiar a modo local cierra la sesión en este dispositivo.
 
-PENDIENTES PARA COMPLETAR LA PLATAFORMA
-Conectar el proyecto Supabase del titular y aplicar schema.sql con RLS.
-Configurar URL y clave pública en js/configuracion.js. Nunca usar service_role.
-Verificar ingreso, registro y aislamiento de usuarios en el servicio real.
-Configurar Google OAuth y sus direcciones de retorno en el proveedor.
-Probar sincronización y conflictos entre Android y portátil.
-Configurar y probar notificaciones automáticas fuera de la aplicación.
-Definir fuentes verificables de productos bancarios para asesoría actualizada.
-La comparación de cuotas actual usa valores introducidos manualmente.
+ESCRITORIO Y ANDROID
+Abre el enlace web en ambos dispositivos. En el portátil también puedes usar
+VER_EN_CELULAR.cmd, si está incluido, para servir la app en localhost:5175.
+Google requiere el enlace HTTPS o el servidor local: no abrir directamente
+el archivo HTML para autenticar. Esta es una web adaptable; no es un APK.
 
-ABRIR EN ESCRITORIO Y ANDROID
-En el portátil puedes abrir index.html o usar VER_EN_CELULAR.cmd si está incluido.
-Desde Android abre https://lina17-prog.github.io/smartfinance-web/
-Esta es una web adaptable; no se ha generado un APK nativo.
-La fecha de prueba es diciembre de 2026. Las pruebas del núcleo y del recorrido
-local pasaron; el servicio remoto sigue pendiente y no se declara verificado.
+SEGURIDAD
+js/configuracion.js contiene únicamente URL y clave pública publicable.
+Nunca incluir contraseñas, claves secretas o service_role en el proyecto.

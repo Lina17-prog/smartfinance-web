@@ -18,14 +18,14 @@ escribir registros. Cliente oficial Supabase con PKCE y renovación de sesión.
 Los cambios con sesión se guardan en la nube; si el servidor falla, se muestra
 el error. No se cambia silenciosamente al guardado local.
 
-PENDIENTE DE FINALIZACIÓN Y PRUEBA
+ESTADO VERIFICADO Y LIMITACIONES
 Google OAuth está activado. Se comprobó el ingreso real con la cuenta del titular,
 el retorno al panel y la creación del registro inicial en la base de datos.
 Se guardó la categoría Educación y se recuperó desde una sesión independiente.
 Al cerrar esa sesión, la categoría privada no apareció en el modo local.
 La vista adaptable se comprobó a 320 y 390 píxeles sin desbordamiento horizontal.
-La aplicación de Google sigue en modo de prueba; falta completar y publicar
-la confirmación de publicación para el acceso general (formulario preparado). La sincronización entre dispositivos
+La aplicación de Google está En producción para usuarios externos.
+La publicación general fue confirmada por la titular y verificada en Google. La sincronización entre dispositivos
 físicos Android/portátil aún no se ha comprobado directamente.
 El registro con correo está habilitado en Supabase y requiere confirmación.
 Para envío a usuarios generales debe configurarse un servicio SMTP propio;

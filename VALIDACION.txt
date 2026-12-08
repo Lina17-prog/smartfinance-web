@@ -26,6 +26,7 @@ LÍMITES DE ESTA VALIDACIÓN
   sin sesión.
 - No se utilizó un teléfono Android físico; las comprobaciones de tamaño
   móvil se realizaron en el navegador.
-- Google mantiene pendiente la confirmación final del paso a producción.
+- Google muestra En producción y Usuarios externos tras la autorización
+  expresa de la titular. El acceso general está habilitado.
 - El correo general requiere SMTP propio; no se probó el registro de correo
   con destinatarios externos. Avisos automáticos fuera de la app pendientes.

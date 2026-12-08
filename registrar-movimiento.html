@@ -31,7 +31,7 @@
       </form>
       <a href="registrar-movimiento.html" class="button primary">+  Registrar movimiento</a>
       <a href="notificaciones.html" aria-label="Obligaciones y avisos">Avisos</a>
-      <a href="completar-perfil.html" class="user-menu"><span class="image-crop avatar" role="img" aria-label="Avatar del perfil de ejemplo" style="aspect-ratio:47/48"><img src="assets/interfaces/04-panel-principal.png" alt="" style="width:3080.85106%;left:-2568.08511%;top:-25.00000%" width="1448" height="1086"></span><span data-profile-name>Lina Escobar</span><span aria-hidden="true">⌄</span></a>
+      <a href="completar-perfil.html" class="user-menu"><span class="sf-avatar" data-profile-initials aria-hidden="true">SF</span><span data-profile-name>Mi perfil</span><span aria-hidden="true">⌄</span></a>
     </div>
   </header>
   <aside class="sidebar" id="navegacion-principal">
@@ -52,81 +52,16 @@
 <i></i><i></i><i></i><i></i>
 </div></aside>
   <main id="contenido" tabindex="-1">
-    <p id="aviso-accion" class="action-notice" role="alert" tabindex="-1" hidden></p>
-    <div class="page-heading">
-<p class="back-link"><a href="panel-principal.html" aria-label="Volver al panel principal">←</a></p>
-    <div class="heading-copy">
-<h1>Registrar movimiento</h1>
-    <p>Registra una nueva operación en tus finanzas: ingreso, gasto, pago o transferencia.</p>
-    </div>
-</div>
-<div class="movement-layout">
-<div class="movement-main">
-<div class="movement-types" role="group" aria-label="Tipos de movimiento">
-      <button type="button" disabled>↓  Ingreso</button> <button type="button" disabled>↑  Gasto</button> <button type="button" disabled>▣  Pago</button> <button type="button" disabled>⇄  Transferencia</button>
-    </div>
-    <form id="formulario-movimiento" autocomplete="off">
-      <fieldset>
-        <legend class="sr-only">Datos del movimiento</legend>
-        <p><label for="tipo-movimiento">Tipo de movimiento<span class="required" aria-hidden="true"> *</span></label><select id="tipo-movimiento" name="tipo" required><option value="ingreso" selected>Ingreso</option>
-<option value="gasto">Gasto</option>
-<option value="pago">Pago</option>
-<option value="transferencia">Transferencia</option></select><small>Selecciona el tipo de operación que vas a registrar.</small></p>
-        <p><label for="cuenta-movimiento">Cuenta<span class="required" aria-hidden="true"> *</span></label><select id="cuenta-movimiento" name="cuenta" required><option value="principal" selected>Cuenta principal</option>
-<option value="nomina">Cuenta Nómina</option>
-<option value="efectivo">Efectivo</option>
-<option value="credito">Tarjeta de crédito</option></select><small>Elige la cuenta en la que se registrará el movimiento.</small></p>
-        <p><label for="categoria-movimiento">Categoría<span class="required" aria-hidden="true"> *</span></label><select id="categoria-movimiento" name="categoria" required><option value="ingresos" selected>Ingresos</option>
-<option value="alimentacion">Alimentación</option>
-<option value="transporte">Transporte</option>
-<option value="servicios">Servicios</option>
-<option value="vivienda">Vivienda</option>
-<option value="salud">Salud</option>
-<option value="ocio">Ocio / Viajes</option></select><small>Selecciona la categoría que mejor describe el movimiento.</small></p>
-        <p><label for="fecha-movimiento">Fecha<span class="required" aria-hidden="true"> *</span></label><input type="date" id="fecha-movimiento" name="fecha" value="2025-01-28" required><small>Indica la fecha del movimiento.</small></p>
-        <p><label for="descripcion-movimiento">Descripción<span class="required" aria-hidden="true"> *</span></label><input type="text" id="descripcion-movimiento" name="descripcion" value="Salario mensual" maxlength="120" required><small>Un nombre breve y claro (ej. Salario, Supermercado, Renta, etc.).</small></p>
-        <p><label for="monto-movimiento">Monto en pesos colombianos, COP<span class="required" aria-hidden="true"> *</span></label><input type="number" id="monto-movimiento" inputmode="decimal" name="monto" min="0.01" step="0.01" value="5200000" required><small>Ingresa el valor del movimiento en pesos colombianos (COP).</small></p>
-        <p><label for="observaciones">Observaciones</label><textarea id="observaciones" name="observaciones" rows="4" cols="24" maxlength="300" aria-describedby="ayuda-observaciones">Pago de nómina correspondiente a enero de 2025.</textarea><small id="ayuda-observaciones">Máximo 300 caracteres.</small></p>
-      </fieldset>
-      <p class="form-actions"><a href="panel-principal.html" class="button secondary">Cancelar</a> <button type="submit" disabled>Guardar movimiento</button></p>
-    </form>
-    </div>
-<div class="movement-asides">
-<aside aria-labelledby="titulo-guia" class="card quick-guide">
-      <h2 id="titulo-guia">Guía rápida</h2>
-      <ul>
-<li>Elige el tipo de movimiento adecuado.</li>
-<li>Selecciona la cuenta y la categoría correspondiente.</li>
-<li>Usa una descripción clara y un monto exacto.</li>
-<li>Agrega observaciones si necesitas más detalle.</li>
-</ul>
-    </aside>
-    <section aria-labelledby="titulo-resumen-movimiento" class="card movement-summary">
-      <h2 id="titulo-resumen-movimiento">Resumen del movimiento</h2>
-      <p>Así se registrará tu operación:</p>
-      <dl>
-<dt>Tipo</dt>
-<dd>Ingreso</dd>
-<dt>Monto</dt>
-<dd>+ $ 5.200.000 COP</dd>
-<dt>Cuenta</dt>
-<dd>Cuenta principal</dd>
-<dt>Categoría</dt>
-<dd>Ingresos</dd>
-<dt>Fecha</dt>
-<dd><time datetime="2025-01-28">28 de enero de 2025</time></dd>
-<dt>Descripción</dt>
-<dd>Salario mensual</dd>
-</dl>
-      </section>
-  </div>
-</div></main>
+    <p role="status" class="card">Cargando SMARTFINANCE y tu información…</p>
+    <noscript>Activa JavaScript en el navegador para utilizar SMARTFINANCE.</noscript>
+  </main>
   <footer class="site-footer">
     <p>SmartFinance · Gestión financiera personal.<span class="owner-credit">Proyecto de Lina Marcela Escobar González · <a href="https://github.com/Lina17-prog">@Lina17-prog</a></span></p>
     <nav aria-label="Recorrido de las interfaces">
       <a href="index.html">Inicio</a> ·
       <a href="mapa-navegacion.html">Mapa de navegación y acceso a las pantallas</a>
     </nav>
+  <p><a href="privacidad.html">Privacidad y datos</a> · <a href="condiciones.html">Condiciones de uso</a></p>
   </footer>
   <details class="reference">
     <summary>Ver la interfaz de referencia: Registrar movimiento</summary>

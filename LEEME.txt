@@ -19,10 +19,11 @@ Los cambios con sesión se guardan en la nube; si el servidor falla, se muestra
 el error. No se cambia silenciosamente al guardado local.
 
 PENDIENTE DE FINALIZACIÓN Y PRUEBA
-Google OAuth todavía está desactivado: falta verificar la identidad del titular
-en Google Cloud y configurar el cliente OAuth y su secreto en Supabase.
-El ingreso real con Google y la sincronización Android/portátil aún no están
-verificados. No se declara esta integración terminada.
+Google OAuth está activado. Se comprobó el ingreso real con la cuenta del titular,
+el retorno al panel y la creación del registro inicial en la base de datos.
+La aplicación de Google sigue en modo de prueba; falta completar y publicar
+su configuración para el acceso general. La sincronización entre dispositivos
+físicos Android/portátil aún no se ha comprobado directamente.
 El registro con correo está habilitado en Supabase y requiere confirmación.
 Para envío a usuarios generales debe configurarse un servicio SMTP propio;
 el correo de prueba de Supabase tiene restricciones de destinatarios y límites.

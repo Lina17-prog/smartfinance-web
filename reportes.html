@@ -31,7 +31,7 @@
       </form>
       <a href="registrar-movimiento.html" class="button primary">+  Registrar movimiento</a>
       <a href="notificaciones.html" aria-label="Obligaciones y avisos">Avisos</a>
-      <a href="completar-perfil.html" class="user-menu"><span class="image-crop avatar" role="img" aria-label="Avatar del perfil de ejemplo" style="aspect-ratio:47/48"><img src="assets/interfaces/04-panel-principal.png" alt="" style="width:3080.85106%;left:-2568.08511%;top:-25.00000%" width="1448" height="1086"></span><span data-profile-name>Lina Escobar</span><span aria-hidden="true">⌄</span></a>
+      <a href="completar-perfil.html" class="user-menu"><span class="sf-avatar" data-profile-initials aria-hidden="true">SF</span><span data-profile-name>Mi perfil</span><span aria-hidden="true">⌄</span></a>
     </div>
   </header>
   <aside class="sidebar" id="navegacion-principal">
@@ -52,150 +52,16 @@
 <i></i><i></i><i></i><i></i>
 </div></aside>
   <main id="contenido" tabindex="-1">
-    <p id="aviso-accion" class="action-notice" role="alert" tabindex="-1" hidden></p>
-    <div class="page-heading">
-<div class="heading-copy">
-<h1>Reportes</h1>
-    <p>Analiza tus finanzas, identifica tendencias y toma mejores decisiones.</p>
-    </div>
-<div class="report-tools">
-<p class="period-select"><label for="periodo" class="sr-only">Período</label> <select id="periodo" name="periodo" disabled><option value="2024-08_2025-01">Últimos 6 meses</option></select></p>
-    <p class="report-actions"><button type="button" disabled>Exportar PDF</button> <button type="button" disabled>Descargar Excel</button></p>
-    </div>
-</div>
-<div class="dashboard-grid">
-<section aria-labelledby="titulo-resumen-reportes" class="card stats-section">
-      <h2 id="titulo-resumen-reportes">Resumen del período</h2>
-      <dl class="summary-cards">
-      <div class="stat-green">
-<span class="stat-icon" aria-hidden="true">▣</span><dt>Ingresos totales</dt>
-<dd><strong>$ 31.200.000 COP</strong></dd>
-<dd>+6,8 % vs. 6 meses anteriores</dd>
-</div>
-      <div class="stat-red">
-<span class="stat-icon" aria-hidden="true">↓</span><dt>Gastos totales</dt>
-<dd><strong>$ 20.880.000 COP</strong></dd>
-<dd>+3,1 % vs. 6 meses anteriores</dd>
-</div>
-      <div class="stat-gold">
-<span class="stat-icon" aria-hidden="true">↑</span><dt>Ahorro total</dt>
-<dd><strong>$ 10.320.000 COP</strong></dd>
-<dd>+14,9 % vs. 6 meses anteriores</dd>
-</div>
-      <div class="stat-gold">
-<span class="stat-icon" aria-hidden="true">◎</span><dt>Tasa de ahorro</dt>
-<dd><strong>33,1 %</strong></dd>
-<dd>+2,3 puntos porcentuales vs. 6 meses anteriores</dd>
-</div>
-    </dl>
-    </section>
-    <section aria-labelledby="titulo-ingresos-gastos" class="card">
-      <h2 id="titulo-ingresos-gastos">Ingresos vs. gastos</h2>
-      <figure><span class="image-crop " role="img" aria-label="Gráfico financiero original de la interfaz de reportes" style="aspect-ratio:515/200"><img src="assets/interfaces/09-reportes.png" alt="" style="width:281.16505%;left:-60.97087%;top:-188.00000%" width="1448" height="1086"></span></figure></section>
-    <section aria-labelledby="titulo-tendencias" class="card">
-      <h2 id="titulo-tendencias">Tendencias mensuales</h2>
-      <figure><span class="image-crop " role="img" aria-label="Gráfico financiero original de la interfaz de reportes" style="aspect-ratio:555/210"><img src="assets/interfaces/09-reportes.png" alt="" style="width:260.90090%;left:-157.65766%;top:-179.04762%" width="1448" height="1086"></span></figure></section>
-    <section aria-labelledby="titulo-distribucion" class="card category-distribution">
-      <h2 id="titulo-distribucion">Distribución por categoría</h2>
-      <div class="distribution-layout">
-<span class="image-crop donut" role="img" aria-label="Gráfico circular original de distribución por categoría" style="aspect-ratio:258/232"><img src="assets/interfaces/09-reportes.png" alt="" style="width:561.24031%;left:-119.37984%;top:-275.00000%" width="1448" height="1086"></span><p>Gastos totales: <strong>$ 20.880.000 COP</strong></p>
-      <div class="table-container">
-      <table>
-        <caption>Distribución de gastos del ejemplo</caption>
-        <thead><tr>
-<th scope="col">Categoría</th>
-<th scope="col">Porcentaje</th>
-</tr></thead>
-        <tbody>
-        <tr>
-<td>Alimentación</td>
-<td>32 %</td>
-</tr>
-        <tr>
-<td>Vivienda</td>
-<td>24 %</td>
-</tr>
-        <tr>
-<td>Transporte</td>
-<td>14 %</td>
-</tr>
-        <tr>
-<td>Servicios</td>
-<td>12 %</td>
-</tr>
-        <tr>
-<td>Salud</td>
-<td>8 %</td>
-</tr>
-        <tr>
-<td>Otros</td>
-<td>10 %</td>
-</tr>
-        </tbody>
-      </table>
-    </div>
-    </div></section>
-    <section aria-labelledby="titulo-top-categorias" class="card">
-      <h2 id="titulo-top-categorias">Top 5 categorías de gasto</h2>
-      <div class="table-container">
-      <table>
-        <caption>Cinco categorías con mayor gasto en el ejemplo</caption>
-        <thead><tr>
-<th scope="col">Categoría</th>
-<th scope="col">Monto</th>
-<th scope="col">Porcentaje</th>
-</tr></thead>
-        <tbody>
-        <tr>
-<td>Alimentación<meter min="0" max="100" value="32" aria-label="Alimentación: 32 por ciento">32%</meter>
-</td>
-<td>$ 6.681.600 COP</td>
-<td>32 %</td>
-</tr>
-        <tr>
-<td>Vivienda<meter min="0" max="100" value="24" aria-label="Vivienda: 24 por ciento">24%</meter>
-</td>
-<td>$ 5.011.200 COP</td>
-<td>24 %</td>
-</tr>
-        <tr>
-<td>Transporte<meter min="0" max="100" value="14" aria-label="Transporte: 14 por ciento">14%</meter>
-</td>
-<td>$ 2.923.200 COP</td>
-<td>14 %</td>
-</tr>
-        <tr>
-<td>Servicios<meter min="0" max="100" value="12" aria-label="Servicios: 12 por ciento">12%</meter>
-</td>
-<td>$ 2.505.600 COP</td>
-<td>12 %</td>
-</tr>
-        <tr>
-<td>Salud<meter min="0" max="100" value="8" aria-label="Salud: 8 por ciento">8%</meter>
-</td>
-<td>$ 1.670.400 COP</td>
-<td>8 %</td>
-</tr>
-        </tbody>
-      </table>
-    </div>
-    </section>
-    <section aria-labelledby="titulo-recomendaciones" class="card recommendations">
-      <h2 id="titulo-recomendaciones">Insights y recomendaciones</h2>
-      <article><h3>Tu ahorro aumentó</h3>
-<p>Ahorraste un 14,9 % más que en el período anterior. ¡Buen trabajo!</p></article>
-      <article><h3>Gasto en alimentación alto</h3>
-<p>Representa el 32 % de tus gastos. Considera planificar compras o buscar alternativas.</p></article>
-      <article><h3>Oportunidad de mejora</h3>
-<p>Tus gastos crecieron 3,1 %. Revisa las categorías con mayor aumento y ajusta tu presupuesto.</p></article>
-      </section>
-  </div></main>
+    <p role="status" class="card">Cargando SMARTFINANCE y tu información…</p>
+    <noscript>Activa JavaScript en el navegador para utilizar SMARTFINANCE.</noscript>
+  </main>
   <footer class="site-footer">
     <p>SmartFinance · Gestión financiera personal.<span class="owner-credit">Proyecto de Lina Marcela Escobar González · <a href="https://github.com/Lina17-prog">@Lina17-prog</a></span></p>
     <nav aria-label="Recorrido de las interfaces">
       <a href="index.html">Inicio</a> ·
       <a href="mapa-navegacion.html">Mapa de navegación y acceso a las pantallas</a>
     </nav>
+  <p><a href="privacidad.html">Privacidad y datos</a> · <a href="condiciones.html">Condiciones de uso</a></p>
   </footer>
   <details class="reference">
     <summary>Ver la interfaz de referencia: Reportes</summary>

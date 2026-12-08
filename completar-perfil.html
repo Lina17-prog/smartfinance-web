@@ -31,7 +31,7 @@
       </form>
       <a href="registrar-movimiento.html" class="button primary">+  Registrar movimiento</a>
       <a href="notificaciones.html" aria-label="Obligaciones y avisos">Avisos</a>
-      <a href="completar-perfil.html" class="user-menu"><span class="image-crop avatar" role="img" aria-label="Avatar del perfil de ejemplo" style="aspect-ratio:47/48"><img src="assets/interfaces/04-panel-principal.png" alt="" style="width:3080.85106%;left:-2568.08511%;top:-25.00000%" width="1448" height="1086"></span><span data-profile-name>Lina Escobar</span><span aria-hidden="true">⌄</span></a>
+      <a href="completar-perfil.html" class="user-menu"><span class="sf-avatar" data-profile-initials aria-hidden="true">SF</span><span data-profile-name>Mi perfil</span><span aria-hidden="true">⌄</span></a>
     </div>
   </header>
   <aside class="sidebar" id="navegacion-principal">
@@ -52,49 +52,16 @@
 <i></i><i></i><i></i><i></i>
 </div></aside>
   <main id="contenido" tabindex="-1">
-    <p id="aviso-accion" class="action-notice" role="alert" tabindex="-1" hidden></p>
-    <div class="page-heading"><div class="heading-copy">
-<h1>Completar perfil</h1>
-    <p>Para empezar a usar SmartFinance, necesitamos algunos datos básicos sobre ti.</p>
-    </div></div>
-<section aria-labelledby="titulo-motivo-perfil" class="profile-callout">
-      <h2 id="titulo-motivo-perfil">¿Por qué completar tu perfil?</h2>
-      <p>Nos permite personalizar tu experiencia y brindarte recomendaciones financieras más útiles y precisas.</p>
-    </section>
-    <section aria-labelledby="titulo-datos-perfil">
-      <div class="profile-step">
-<h2 id="titulo-datos-perfil">Paso 1 de 1: Completa tu información personal</h2>
-      <p><progress value="1" max="1" aria-label="Paso 1 de 1">Paso 1 de 1</progress></p>
-      </div>
-<div class="profile-card">
-<aside aria-labelledby="titulo-informacion-perfil">
-      <span class="image-crop profile-art" role="img" aria-label="Ilustración original del perfil personal" style="aspect-ratio:285/245"><img src="assets/interfaces/03-completar-perfil.png" alt="" style="width:508.07018%;left:-110.52632%;top:-193.87755%" width="1448" height="1086"></span><h2 id="titulo-informacion-perfil">Tu información, segura</h2>
-      <ul>
-<li>Protección de tus datos prevista en el proyecto.</li>
-<li>Información para mejorar tu experiencia.</li>
-<li>Control de tu información desde tu perfil.</li>
-</ul>
-    </aside>
-  <form id="formulario-perfil" autocomplete="off">
-        <fieldset>
-          <legend class="sr-only">Información personal</legend>
-          <p><label for="nombres">Nombres<span class="required" aria-hidden="true"> *</span></label><input type="text" id="nombres" name="nombres" placeholder="Ej. Lina" aria-describedby="ayuda-nombres" required><small id="ayuda-nombres">Ingresa tus nombres como aparecen en tu cédula.</small></p>
-          <p><label for="apellidos">Apellidos<span class="required" aria-hidden="true"> *</span></label><input type="text" id="apellidos" name="apellidos" placeholder="Ej. Escobar" required></p>
-          <p><label for="cedula">Cédula<span class="required" aria-hidden="true"> *</span></label><input type="text" id="cedula" name="cedula" inputmode="numeric" pattern="[0-9]+" placeholder="Ej. 1234567890" aria-describedby="ayuda-cedula" required><small id="ayuda-cedula">Ingresa solo números, sin puntos ni espacios.</small></p>
-          <p><label for="nacimiento">Fecha de nacimiento<span class="required" aria-hidden="true"> *</span></label><input type="date" id="nacimiento" name="nacimiento" required></p>
-          <p><label for="telefono">Teléfono<span class="required" aria-hidden="true"> *</span></label><input type="tel" id="telefono" name="telefono" placeholder="Ej. 300 123 4567" aria-describedby="ayuda-telefono" required><small id="ayuda-telefono">Puedes ingresar un número móvil o fijo.</small></p>
-          <p><label for="ciudad">Ciudad<span class="required" aria-hidden="true"> *</span></label><input type="text" id="ciudad" name="ciudad" placeholder="Ej. Bogotá" required></p>
-        </fieldset>
-        <p class="form-actions"><a href="panel-principal.html" class="button secondary">Cancelar</a> <button type="submit" disabled>Guardar perfil</button></p>
-      </form>
-    </div></section>
-    </main>
+    <p role="status" class="card">Cargando SMARTFINANCE y tu información…</p>
+    <noscript>Activa JavaScript en el navegador para utilizar SMARTFINANCE.</noscript>
+  </main>
   <footer class="site-footer">
     <p>SmartFinance · Gestión financiera personal.<span class="owner-credit">Proyecto de Lina Marcela Escobar González · <a href="https://github.com/Lina17-prog">@Lina17-prog</a></span></p>
     <nav aria-label="Recorrido de las interfaces">
       <a href="index.html">Inicio</a> ·
       <a href="mapa-navegacion.html">Mapa de navegación y acceso a las pantallas</a>
     </nav>
+  <p><a href="privacidad.html">Privacidad y datos</a> · <a href="condiciones.html">Condiciones de uso</a></p>
   </footer>
   <details class="reference">
     <summary>Ver la interfaz de referencia: Completar perfil</summary>

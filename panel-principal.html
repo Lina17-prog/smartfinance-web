@@ -31,7 +31,7 @@
       </form>
       <a href="registrar-movimiento.html" class="button primary">+  Registrar movimiento</a>
       <a href="notificaciones.html" aria-label="Obligaciones y avisos">Avisos</a>
-      <a href="completar-perfil.html" class="user-menu"><span class="image-crop avatar" role="img" aria-label="Avatar del perfil de ejemplo" style="aspect-ratio:47/48"><img src="assets/interfaces/04-panel-principal.png" alt="" style="width:3080.85106%;left:-2568.08511%;top:-25.00000%" width="1448" height="1086"></span><span data-profile-name>Lina Escobar</span><span aria-hidden="true">⌄</span></a>
+      <a href="completar-perfil.html" class="user-menu"><span class="sf-avatar" data-profile-initials aria-hidden="true">SF</span><span data-profile-name>Mi perfil</span><span aria-hidden="true">⌄</span></a>
     </div>
   </header>
   <aside class="sidebar" id="navegacion-principal">
@@ -52,141 +52,16 @@
 <i></i><i></i><i></i><i></i>
 </div></aside>
   <main id="contenido" tabindex="-1">
-    <p id="aviso-accion" class="action-notice" role="alert" tabindex="-1" hidden></p>
-    <div class="page-heading">
-<div class="heading-copy">
-<h1>Panel principal</h1>
-    <p data-welcome>¡Hola, Lina! Aquí tienes un resumen de tus finanzas.</p>
-    </div>
-<p class="period-select"><label for="periodo" class="sr-only">Período</label> <select id="periodo" name="periodo" disabled><option value="2025-01">Enero 2025</option></select></p>
-    </div>
-<div class="dashboard-grid">
-<section aria-labelledby="titulo-resumen-panel" class="card stats-section">
-      <h2 id="titulo-resumen-panel">Resumen financiero</h2>
-      <dl class="summary-cards">
-      <div class="stat-mint">
-<span class="stat-icon" aria-hidden="true">▣</span><dt>Saldo total</dt>
-<dd><strong>$ 8.450.000 COP</strong></dd>
-<dd>+5,8 % vs. mes anterior</dd>
-</div>
-      <div class="stat-green">
-<span class="stat-icon" aria-hidden="true">↓</span><dt>Ingresos del mes</dt>
-<dd><strong>$ 5.200.000 COP</strong></dd>
-<dd>+4,0 % vs. mes anterior</dd>
-</div>
-      <div class="stat-red">
-<span class="stat-icon" aria-hidden="true">↑</span><dt>Gastos del mes</dt>
-<dd><strong>$ 3.480.000 COP</strong></dd>
-<dd>+2,9 % vs. mes anterior</dd>
-</div>
-      <div class="stat-gold">
-<span class="stat-icon" aria-hidden="true">◎</span><dt>Ahorro</dt>
-<dd><strong>$ 1.720.000 COP</strong></dd>
-<dd>+11,3 % vs. mes anterior</dd>
-</div>
-    </dl>
-    </section>
-    <section aria-labelledby="titulo-comportamiento" class="card panel-trend">
-      <h2 id="titulo-comportamiento">Comportamiento financiero mensual</h2>
-      <figure><span class="image-crop " role="img" aria-label="Gráfico original de ingresos y gastos, de agosto de 2024 a enero de 2025" style="aspect-ratio:635/260"><img src="assets/interfaces/04-panel-principal.png" alt="" style="width:228.03150%;left:-47.55906%;top:-159.23077%" width="1448" height="1086"></span></figure></section>
-    <section aria-labelledby="titulo-gastos-categoria" class="card category-distribution">
-      <h2 id="titulo-gastos-categoria">Gastos por categoría</h2>
-      <div class="distribution-layout">
-<span class="image-crop donut" role="img" aria-label="Gráfico circular original de gastos por categoría" style="aspect-ratio:252/246"><img src="assets/interfaces/04-panel-principal.png" alt="" style="width:574.60317%;left:-380.95238%;top:-171.95122%" width="1448" height="1086"></span><p>Gastos del mes: <strong>$ 3.480.000 COP</strong></p>
-      <div class="table-container">
-      <table>
-        <caption>Distribución de gastos del ejemplo</caption>
-        <thead><tr>
-<th scope="col">Categoría</th>
-<th scope="col">Porcentaje</th>
-</tr></thead>
-        <tbody>
-        <tr>
-<td>Alimentación</td>
-<td>32 %</td>
-</tr>
-        <tr>
-<td>Vivienda</td>
-<td>24 %</td>
-</tr>
-        <tr>
-<td>Transporte</td>
-<td>14 %</td>
-</tr>
-        <tr>
-<td>Servicios</td>
-<td>12 %</td>
-</tr>
-        <tr>
-<td>Salud</td>
-<td>8 %</td>
-</tr>
-        <tr>
-<td>Otros</td>
-<td>10 %</td>
-</tr>
-        </tbody>
-      </table>
-    </div>
-    </div></section>
-    <section aria-labelledby="titulo-recientes" class="card recent-movements">
-      <h2 id="titulo-recientes">Movimientos recientes</h2>
-      <a href="historial.html">Ver historial</a>
-      <div class="table-container">
-      <table class="mobile-records" role="table">
-        <caption>Movimientos recientes de enero de 2025</caption>
-        <thead role="rowgroup"><tr role="row">
-<th scope="col" role="columnheader">Fecha</th>
-<th scope="col" role="columnheader">Descripción</th>
-<th scope="col" role="columnheader">Categoría</th>
-<th scope="col" role="columnheader">Monto</th>
-</tr></thead>
-        <tbody role="rowgroup">
-        <tr role="row">
-<td role="cell" data-label="Fecha"><time datetime="2025-01-28">28 ene 2025</time></td>
-<td role="cell" data-label="Descripción">Supermercado</td>
-<td role="cell" data-label="Categoría">Alimentación</td>
-<td role="cell" data-label="Monto">- $ 356.000 COP</td>
-</tr>
-        <tr role="row">
-<td role="cell" data-label="Fecha"><time datetime="2025-01-27">27 ene 2025</time></td>
-<td role="cell" data-label="Descripción">Transporte</td>
-<td role="cell" data-label="Categoría">Transporte</td>
-<td role="cell" data-label="Monto">- $ 120.000 COP</td>
-</tr>
-        <tr role="row">
-<td role="cell" data-label="Fecha"><time datetime="2025-01-25">25 ene 2025</time></td>
-<td role="cell" data-label="Descripción">Nómina</td>
-<td role="cell" data-label="Categoría">Ingresos</td>
-<td role="cell" data-label="Monto">+ $ 5.200.000 COP</td>
-</tr>
-        <tr role="row">
-<td role="cell" data-label="Fecha"><time datetime="2025-01-24">24 ene 2025</time></td>
-<td role="cell" data-label="Descripción">Servicios (luz, agua, internet)</td>
-<td role="cell" data-label="Categoría">Servicios</td>
-<td role="cell" data-label="Monto">- $ 298.000 COP</td>
-</tr>
-        </tbody>
-      </table>
-    </div>
-    </section>
-    <section id="metas" aria-labelledby="titulo-metas" class="card goals-card">
-      <h2 id="titulo-metas">Metas y recordatorios</h2>
-      <article><h3>Viaje de vacaciones</h3>
-<p>Meta: $ 4.000.000 COP · Ahorrado: $ 1.720.000 COP</p>
-<p><meter min="0" max="100" value="43" aria-label="Avance del viaje de vacaciones: 43 por ciento">43 %</meter> 43 %</p></article>
-      <article><h3>Pagar servicios</h3>
-<p>Vence el <time datetime="2025-01-31">31 de enero de 2025</time> · Próximo pago.</p></article>
-      <article><h3>Aumentar mi ahorro</h3>
-<p>Ahorrar al menos $ 1.500.000 COP este mes.</p></article>
-    </section>
-  </div></main>
+    <p role="status" class="card">Cargando SMARTFINANCE y tu información…</p>
+    <noscript>Activa JavaScript en el navegador para utilizar SMARTFINANCE.</noscript>
+  </main>
   <footer class="site-footer">
     <p>SmartFinance · Gestión financiera personal.<span class="owner-credit">Proyecto de Lina Marcela Escobar González · <a href="https://github.com/Lina17-prog">@Lina17-prog</a></span></p>
     <nav aria-label="Recorrido de las interfaces">
       <a href="index.html">Inicio</a> ·
       <a href="mapa-navegacion.html">Mapa de navegación y acceso a las pantallas</a>
     </nav>
+  <p><a href="privacidad.html">Privacidad y datos</a> · <a href="condiciones.html">Condiciones de uso</a></p>
   </footer>
   <details class="reference">
     <summary>Ver la interfaz de referencia: Panel principal</summary>

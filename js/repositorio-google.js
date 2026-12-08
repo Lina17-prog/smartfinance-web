@@ -15,15 +15,15 @@ window.SFRepository=class {
  async google(){
   this.requireClient();
   if(!/^https?:$/.test(new URL(location.href).protocol))throw Error('Para ingresar con Google abre SMARTFINANCE desde su enlace web o desde el servidor local; no desde el archivo HTML.');
-  let response;try{response=await fetch(this.config.url+'/auth/v1/settings',{headers:{apikey:this.config.publicKey}});}catch{throw Error('No se pudo conectar con el servicio de acceso. Revisa tu conexión e inténtalo de nuevo.');}
+  let response;try{response=await fetch(this.config.url+'/auth/v1/settings',{headers:{apikey:this.config.publicKey},signal:typeof AbortSignal!=='undefined'&&AbortSignal.timeout?AbortSignal.timeout(15000):undefined});}catch{throw Error('No se pudo conectar con el servicio de acceso. Revisa tu conexión e inténtalo de nuevo.');}
   if(!response.ok)throw Error('El servicio de acceso no está disponible. Inténtalo de nuevo en unos minutos.');
   const settings=await response.json();if(!settings.external?.google)throw Error('El acceso con Google aún está pendiente de activación por la administradora de SMARTFINANCE. Tus datos locales se conservan.');
   const {error}=await this.client.auth.signInWithOAuth({provider:'google',options:{redirectTo:new URL('panel-principal.html',location.href).href,queryParams:{prompt:'select_account'}}});if(error)throw Error(this.authError(error));
  }
  async request(path,options={}){
   this.requireClient();const {data,error}=await this.client.auth.getSession();if(error||!data.session)throw Error('La sesión expiró. Inicia sesión antes de guardar.');this.session=data.session;
-  const response=await fetch(this.config.url+path,{...options,headers:{apikey:this.config.publicKey,Authorization:'Bearer '+this.session.access_token,'Content-Type':'application/json',...options.headers}});
-  const body=await response.text();let result;try{result=body?JSON.parse(body):null;}catch{throw Error('El servidor devolvió una respuesta no válida. No se confirmó el guardado.');}
+  let response,body;try{response=await fetch(this.config.url+path,{...options,signal:typeof AbortSignal!=='undefined'&&AbortSignal.timeout?AbortSignal.timeout(15000):undefined,headers:{apikey:this.config.publicKey,Authorization:'Bearer '+this.session.access_token,'Content-Type':'application/json',...options.headers}});body=await response.text();}catch(error){throw Error(error.name==='TimeoutError'?'El servidor tardó demasiado. No se confirmó el guardado. Revisa la conexión y vuelve a intentarlo.':'No se pudo conectar con el servidor. No se confirmó el guardado. Revisa tu conexión y vuelve a intentarlo.');}
+  let result;try{result=body?JSON.parse(body):null;}catch{throw Error('El servidor devolvió una respuesta no válida. No se confirmó el guardado.');}
   if(!response.ok)throw Error(response.status===401?'La sesión expiró. Vuelve a iniciar sesión.':response.status===403?'No tienes permiso para acceder a estos datos.':response.status===409?'Tu cuenta se actualizó en otro dispositivo. Recarga antes de continuar.':result?.message||'No fue posible completar la operación.');return result;
  }
  async load(){

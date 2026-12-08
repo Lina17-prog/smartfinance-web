@@ -31,7 +31,7 @@
       </form>
       <a href="registrar-movimiento.html" class="button primary">+  Registrar movimiento</a>
       <a href="notificaciones.html" aria-label="Obligaciones y avisos">Avisos</a>
-      <a href="completar-perfil.html" class="user-menu"><span class="image-crop avatar" role="img" aria-label="Avatar del perfil de ejemplo" style="aspect-ratio:47/48"><img src="assets/interfaces/04-panel-principal.png" alt="" style="width:3080.85106%;left:-2568.08511%;top:-25.00000%" width="1448" height="1086"></span><span data-profile-name>Lina Escobar</span><span aria-hidden="true">⌄</span></a>
+      <a href="completar-perfil.html" class="user-menu"><span class="sf-avatar" data-profile-initials aria-hidden="true">SF</span><span data-profile-name>Mi perfil</span><span aria-hidden="true">⌄</span></a>
     </div>
   </header>
   <aside class="sidebar" id="navegacion-principal">
@@ -52,94 +52,16 @@
 <i></i><i></i><i></i><i></i>
 </div></aside>
   <main id="contenido" tabindex="-1">
-    <p id="aviso-accion" class="action-notice" role="alert" tabindex="-1" hidden></p>
-    <div class="page-heading">
-<div class="heading-copy">
-<h1>Cuentas</h1>
-    <p>Gestiona tus cuentas financieras, consulta sus saldos y movimientos.</p>
-    </div>
-<p class="period-select"><label for="periodo" class="sr-only">Período</label> <select id="periodo" name="periodo" disabled><option value="2025-01">Enero 2025</option></select></p>
-    </div>
-<section aria-labelledby="titulo-saldo-cuentas" class="accounts-overview">
-      <h2 id="titulo-saldo-cuentas">Resumen de cuentas</h2>
-      <dl class="summary-cards">
-      <div class="stat-mint">
-<span class="stat-icon" aria-hidden="true">▣</span><dt>Saldo total en cuentas</dt>
-<dd><strong>$ 8.450.000 COP</strong></dd>
-<dd>+5,8 % vs. mes anterior</dd>
-</div>
-    </dl>
-      <button type="button" disabled>Agregar cuenta</button>
-    </section>
-    <div role="group" aria-label="Filtrar cuentas por estado">
-<button type="button" disabled>Todas (4)</button> <button type="button" disabled>Activas (4)</button> <button type="button" disabled>Inactivas (0)</button>
-</div>
-    <p><label for="orden-cuentas">Ordenar por</label> <select id="orden-cuentas" name="orden" disabled><option>Tipo de cuenta</option></select></p>
-    <section aria-labelledby="titulo-lista-cuentas" class="account-list">
-      <h2 id="titulo-lista-cuentas">Tus cuentas</h2>
-      <article class="account-card card" aria-labelledby="cuenta-1">
-      <h3 id="cuenta-1">Ahorros</h3>
-      <p>Banco Nacional</p>
-      <dl>
-<dt>Número de cuenta</dt>
-<dd>**** 4587</dd>
-<dt>Estado</dt>
-<dd>Activa</dd>
-<dt>Saldo</dt>
-<dd>$ 3.200.000 COP</dd>
-</dl>
-
-      <p class="account-actions"><button type="button" disabled aria-label="Ver movimientos de Ahorros">Ver movimientos</button> <button type="button" disabled aria-label="Editar cuenta Ahorros">Editar</button> <button type="button" disabled aria-label="Más opciones de Ahorros">Más opciones</button></p>
-    </article><article class="account-card card" aria-labelledby="cuenta-2">
-      <h3 id="cuenta-2">Corriente</h3>
-      <p>Banco de Bogotá</p>
-      <dl>
-<dt>Número de cuenta</dt>
-<dd>**** 8934</dd>
-<dt>Estado</dt>
-<dd>Activa</dd>
-<dt>Saldo</dt>
-<dd>$ 2.750.000 COP</dd>
-</dl>
-
-      <p class="account-actions"><button type="button" disabled aria-label="Ver movimientos de Corriente">Ver movimientos</button> <button type="button" disabled aria-label="Editar cuenta Corriente">Editar</button> <button type="button" disabled aria-label="Más opciones de Corriente">Más opciones</button></p>
-    </article><article class="account-card card" aria-labelledby="cuenta-3">
-      <h3 id="cuenta-3">Efectivo</h3>
-      <p>Billetera personal</p>
-      <dl>
-<dt>Número de cuenta</dt>
-<dd>**** 0000</dd>
-<dt>Estado</dt>
-<dd>Activa</dd>
-<dt>Saldo</dt>
-<dd>$ 500.000 COP</dd>
-</dl>
-
-      <p class="account-actions"><button type="button" disabled aria-label="Ver movimientos de Efectivo">Ver movimientos</button> <button type="button" disabled aria-label="Editar cuenta Efectivo">Editar</button> <button type="button" disabled aria-label="Más opciones de Efectivo">Más opciones</button></p>
-    </article><article class="account-card card" aria-labelledby="cuenta-4">
-      <h3 id="cuenta-4">Tarjeta de crédito</h3>
-      <p>Banco Nacional</p>
-      <dl>
-<dt>Número de cuenta</dt>
-<dd>**** 2219</dd>
-<dt>Estado</dt>
-<dd>Activa</dd>
-<dt>Saldo utilizado</dt>
-<dd>$ 2.000.000 COP</dd>
-<dt>Límite de crédito</dt>
-<dd>$ 5.000.000 COP</dd>
-</dl>
-      <p class="credit-usage"><meter min="0" max="100" value="40" aria-label="Cupo de crédito utilizado: 40 por ciento">40 %</meter> 40 % utilizado</p>
-      <p class="account-actions"><button type="button" disabled aria-label="Ver movimientos de Tarjeta de crédito">Ver movimientos</button> <button type="button" disabled aria-label="Editar cuenta Tarjeta de crédito">Editar</button> <button type="button" disabled aria-label="Más opciones de Tarjeta de crédito">Más opciones</button></p>
-    </article>
-    </section>
-    </main>
+    <p role="status" class="card">Cargando SMARTFINANCE y tu información…</p>
+    <noscript>Activa JavaScript en el navegador para utilizar SMARTFINANCE.</noscript>
+  </main>
   <footer class="site-footer">
     <p>SmartFinance · Gestión financiera personal.<span class="owner-credit">Proyecto de Lina Marcela Escobar González · <a href="https://github.com/Lina17-prog">@Lina17-prog</a></span></p>
     <nav aria-label="Recorrido de las interfaces">
       <a href="index.html">Inicio</a> ·
       <a href="mapa-navegacion.html">Mapa de navegación y acceso a las pantallas</a>
     </nav>
+  <p><a href="privacidad.html">Privacidad y datos</a> · <a href="condiciones.html">Condiciones de uso</a></p>
   </footer>
   <details class="reference">
     <summary>Ver la interfaz de referencia: Cuentas</summary>

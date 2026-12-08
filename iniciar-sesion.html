@@ -26,47 +26,8 @@
   </header>
 
   <main id="contenido" tabindex="-1">
-    <div class="login-layout">
-<section aria-labelledby="titulo-sesion" class="login-card">
-      <h1 id="titulo-sesion">Inicia sesión en SmartFinance</h1>
-      <p id="aviso-accion" class="action-notice" role="alert" tabindex="-1" hidden></p>
-      <p>Accede a tu panel financiero, registra movimientos y controla tus finanzas en un solo lugar.</p>
-      <div id="acceso-google"><button type="button" disabled>Acceder con Google<span class="google-letter" aria-hidden="true">G</span></button></div>
-      <p>O continúa con tu correo</p>
-      <form method="post" id="formulario-sesion" aria-describedby="aviso-sesion" autocomplete="off" class="login-form">
-        <p><label for="correo">Correo electrónico<span class="required" aria-hidden="true"> *</span></label><input type="email" id="correo" name="correo" autocomplete="username" aria-describedby="error-correo" placeholder="Tu correo electrónico" required><small class="field-error" id="error-correo" hidden></small></p>
-        <p><label for="contrasena">Contraseña<span class="required" aria-hidden="true"> *</span></label><input type="password" id="contrasena" name="contrasena" autocomplete="current-password" aria-describedby="error-contrasena" placeholder="Tu contraseña" required> <button id="mostrar-contrasena" type="button" aria-pressed="false" disabled>Mostrar contraseña</button><small class="field-error" id="error-contrasena" hidden></small></p>
-        <p><input type="checkbox" id="recordarme" name="recordarme" checked> <label for="recordarme">Recordarme</label> <button id="recuperar-contrasena" type="button" disabled>¿Olvidaste tu contraseña?</button></p>
-        <button type="submit" disabled>Iniciar sesión</button>
-        <p>¿No tienes una cuenta? <a href="#registro" data-register>Regístrate gratis</a></p>
-      </form>
-      <p id="aviso-sesion" class="prototype-note">El ingreso con Google y correo aún no está habilitado. Puedes recorrer todas las pantallas con la demostración.</p>
-
-      <section class="demo-access" aria-labelledby="titulo-demostracion">
-        <h2 id="titulo-demostracion">Conoce SMARTFINANCE</h2>
-        <p>Recorre las pantallas con datos de ejemplo, sin registrarte.</p>
-        <label for="nombre-demostracion">Tu nombre para la demostración (opcional)</label>
-        <input id="nombre-demostracion" type="text" maxlength="80" placeholder="¿Cómo te llamas?" autocomplete="off">
-        <button type="button" class="primary" data-demo-access>Entrar a la demostración</button>
-      </section>
-      <noscript><p class="action-notice">JavaScript está desactivado. <a href="panel-principal.html">Abre aquí el panel de demostración</a>.</p></noscript>
-    </section>
-    <aside aria-labelledby="titulo-acceso" class="login-benefits">
-      <h2 id="titulo-acceso">Tu información financiera, siempre segura</h2>
-      <p>Controla tus finanzas en un solo lugar.</p>
-      <span class="image-crop login-art" role="img" aria-label="Ilustración original de acceso seguro" style="aspect-ratio:505/295"><img src="assets/interfaces/02-iniciar-sesion.png" alt="" style="width:286.73267%;left:-158.41584%;top:-125.42373%" width="1448" height="1086"></span><dl>
-<dt>Acceso seguro</dt>
-<dd>Protección de tu cuenta y tus datos prevista en el proyecto.</dd>
-<dt>Control total</dt>
-<dd>Gestiona ingresos, gastos y ahorros.</dd>
-<dt>Siempre disponible</dt>
-<dd>Accede desde cualquier dispositivo.</dd>
-</dl>
-    </aside>
-    </div>
-<nav aria-label="Información de acceso">
-      <button type="button" disabled>Términos</button> <button type="button" disabled>Política de privacidad</button> <a href="index.html#ayuda">Ayuda</a>
-    </nav>
+    <p role="status" class="card">Cargando SMARTFINANCE y tu información…</p>
+    <noscript>Activa JavaScript en el navegador para utilizar SMARTFINANCE.</noscript>
   </main>
   <footer class="site-footer">
     <p>SmartFinance · Gestión financiera personal.<span class="owner-credit">Proyecto de Lina Marcela Escobar González · <a href="https://github.com/Lina17-prog">@Lina17-prog</a></span></p>
@@ -74,6 +35,7 @@
       <a href="index.html">Inicio</a> ·
       <a href="mapa-navegacion.html">Mapa de navegación y acceso a las pantallas</a>
     </nav>
+  <p><a href="privacidad.html">Privacidad y datos</a> · <a href="condiciones.html">Condiciones de uso</a></p>
   </footer>
   <details class="reference">
     <summary>Ver la interfaz de referencia: Iniciar sesión</summary>
